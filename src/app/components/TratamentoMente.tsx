@@ -1,12 +1,15 @@
-import { Brain, Wind, Heart, Users, Sparkles } from "lucide-react";
+import { Brain, Wind, Heart, Users, Sparkles, Shield, Eye, Activity } from "lucide-react";
 import menteImage from "../../assets/2fa025411e6a2b9649791f6606fdc20d09b832f8.png";
 
 export function TratamentoMente() {
   const focos = [
     { icon: Wind, title: "Ansiedade, angústia e sofrimento psíquico" },
+    { icon: Eye, title: "Medos inconscientes e fobias específicas" },
+    { icon: Shield, title: "Traumas" },
     { icon: Heart, title: "Compulsões (incluindo compulsão alimentar)" },
     { icon: Brain, title: "Lutos e fases difíceis" },
     { icon: Users, title: "Dificuldades de relacionamento" },
+    { icon: Activity, title: "Distúrbios psicossomáticos" },
     { icon: Sparkles, title: "Autoconhecimento e fortalecimento emocional" }
   ];
 

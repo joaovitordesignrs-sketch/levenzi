@@ -9,7 +9,8 @@ export function TratamentoCorpo() {
     { icon: Shield, title: "Longevidade saudável e prevenção" },
     { icon: Apple, title: "Pós-bariátrico" },
     { icon: Zap, title: "Tratamento de déficit nutricional" },
-    { icon: FlaskConical, title: "Energia, disposição e bem-estar com plano individualizado" }
+    { icon: FlaskConical, title: "Energia, disposição e bem-estar com plano individualizado" },
+    { icon: Heart, title: "Tratamento de questões ligadas ao climatério e menopausa" }
   ];
 
   const avaliacaoHormonal = [

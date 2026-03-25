@@ -6,28 +6,32 @@ export function FAQ() {
 
   const faqs = [
     {
-      question: "Nutrólogo em Goiânia atende emagrecimento?",
-      answer: "Sim. O acompanhamento médico em nutrologia pode ser direcionado ao emagrecimento saudável, com estratégia individualizada e acompanhamento."
+      question: "A Nutrologia atende emagrecimento?",
+      answer: "Sim. O acompanhamento médico em nutrologia pode ser direcionado ao emagrecimento saudável, com estratégia individualizada, acompanhamento clínico e laboratorial contínuo."
     },
     {
-      question: "Atende ganho de massa muscular / hipertrofia?",
-      answer: "Sim. O acompanhamento pode ser direcionado para performance, saúde e ganho de massa com segurança."
+      question: "Atende ganho de massa muscular e hipertrofia?",
+      answer: "Sim. O acompanhamento pode ser direcionado para performance, saúde e ganho de massa muscular com segurança, por meio de orientação nutricional e avaliação médica."
     },
     {
       question: "Vocês atendem pós-bariátrico?",
-      answer: "Sim. Existe acompanhamento voltado para ajustes e suporte ao pós-bariátrico e qualidade de vida."
+      answer: "Sim. Oferecemos acompanhamento voltado para ajustes nutricionais, suplementação e suporte clínico no pós-bariátrico, visando qualidade de vida e prevenção de deficiências nutricionais."
     },
     {
       question: "Vocês fazem avaliação e reposição hormonal?",
-      answer: "Sim — quando indicada, após avaliação médica e exames, com acompanhamento e segurança."
+      answer: "Sim — quando indicada, após avaliação médica criteriosa e exames laboratoriais, com acompanhamento regular e segurança clínica."
     },
     {
-      question: "Psicoterapia ajuda ansiedade e compulsões?",
-      answer: "Sim. A psicoterapia/psicanálise trabalha questões emocionais, padrões e sofrimento psíquico, incluindo ansiedade, compulsões e luto."
+      question: "A psicoterapia ajuda em casos de ansiedade e compulsões?",
+      answer: "Sim. A psicoterapia/psicanálise trabalha questões emocionais, padrões inconscientes e sofrimento psíquico, incluindo ansiedade, fobias, compulsões, traumas, luto e distúrbios psicossomáticos."
     },
     {
-      question: "Corpo e mente são o mesmo atendimento?",
-      answer: "Não. São acompanhamentos diferentes, conduzidos por profissionais diferentes."
+      question: "O tratamento do corpo e da mente são o mesmo atendimento?",
+      answer: "Não. São acompanhamentos diferentes, conduzidos por profissionais distintos. Porém, a atuação conjunta entre nutrologia e psicoterapia pode potencializar os resultados, tratando o paciente de forma integral."
+    },
+    {
+      question: "Atendem questões ligadas ao climatério e menopausa?",
+      answer: "Sim. O acompanhamento em nutrologia inclui avaliação e manejo de sintomas relacionados ao climatério e à menopausa, com abordagem individualizada."
     }
   ];
 

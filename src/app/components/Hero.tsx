@@ -68,7 +68,7 @@ export function Hero() {
             </div>
             
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6 leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-              Nutrólogo e Psicoterapeuta em <span className="text-[#D0B14B] drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">Goiânia</span>
+              Nutrologia e Psicoterapia em <span className="text-[#D0B14B] drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">Goiânia</span>
             </h1>
             
             <p className="text-base md:text-xl text-white mb-3 md:mb-4 leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
@@ -76,7 +76,7 @@ export function Hero() {
             </p>
             
             <p className="text-sm md:text-lg text-white/95 mb-6 md:mb-8 leading-relaxed drop-shadow-[0_2px_6px_rgba(0,0,0,0.5)]">
-              Nutrologia e Medicina Generalista para emagrecimento, hipertrofia, longevidade saudável, pós-bariátrico, déficits nutricionais e avaliação hormonal + Psicoterapia/Psicanálise para ansiedade, compulsões, luto, sofrimento psíquico e dificuldades de relacionamento.
+              Nutrologia e Medicina Generalista para emagrecimento, hipertrofia, longevidade saudável, pós-bariátrico, déficits nutricionais e avaliação hormonal + Psicoterapia/Psicanálise para identificar e resolver medos inconscientes e angústias que podem se manifestar como ansiedade generalizada ou fobias específicas, traumas, depressões, crises emocionais, conflitos familiares e de relacionamento, transtornos obsessivo-compulsivos, distúrbios psicossomáticos e demais causas de sofrimento psíquico, que podem, inclusive, promover reflexos no corpo.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-3 md:gap-4">
